@@ -1,6 +1,6 @@
 # Per-camera classification of volcano surveillance images with frozen foundation-model features
 
-Code for the article *[title]* (Morales Méndez, Riquelme Ríos, Hidalgo Bahamonde and Mendoza Vivallo,
+Code for the article *Per-camera classification of volcano surveillance images with frozen self-supervised features* (Morales Méndez, Riquelme Ríos, Hidalgo Bahamonde and Mendoza Vivallo,
 submitted to *Earth Science Informatics*). It reproduces the experiments of the article from the
 dataset released with it:
 
