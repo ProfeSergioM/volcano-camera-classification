@@ -1,0 +1,21 @@
+no,view,volcano,f1_S9,f1_S8-vis,f1_S8-night,f1_S7,chosen,vista_key,act_recall,false_alarm,f1_chosen
+1,Andarivel,Nevados de Chillán,0.8053,0.7138,0.795,0.831,S7,Nevados_Chillan/andarivel,0.9267,0.0482,0.831
+2,Arauco,Nevados de Chillán,0.9038,0.8915,0.9085,0.9028,S9,Nevados_Chillan/arauco,0.9363,0.0499,0.9038
+3,Portezuelo,Nevados de Chillán,0.8609,0.8331,0.9037,0.9253,S7,Nevados_Chillan/portezuelo,0.9633,0.1076,0.9253
+4,La Cruz,Llaima,0.9333,0.9492,0.9333,0.9333,S8-vis,Llaima/lacruz,0.8596,0.0073,0.9492
+5,Lave,Llaima,0.8618,0.7995,0.8618,0.8618,S9,Llaima/lave,1.0,0.0176,0.8618
+6,Paile,Llaima,0.9996,0.9996,0.9996,0.9996,S9,Llaima/paile,,0.0,0.9996
+7,Coñaripe,Villarrica,0.9073,0.9245,0.9189,0.9352,S7,Villarrica/conaripe,0.9701,0.027,0.9352
+8,CVV,Villarrica,0.9743,0.978,0.9707,0.9611,S9,Villarrica/cvv,0.9974,0.0067,0.9743
+9,Cuevas Volcánicas,Villarrica,0.8488,0.8106,0.8603,0.901,S7,Villarrica/pcuevasvolcanicas,0.9813,0.0516,0.901
+10,Llafenco,Villarrica,0.822,0.7765,0.8766,0.9018,S7,Villarrica/llafenco,0.9209,0.0471,0.9018
+11,Nevados,Villarrica,0.8596,0.8977,0.9684,0.9573,S8-night,Villarrica/nevados,0.988,0.0119,0.9684
+12,Pucón,Villarrica,0.8333,0.8305,0.8839,0.9363,S7,Villarrica/pucon,0.9961,0.0013,0.9363
+13,VN2,Villarrica,0.8392,0.7734,0.8875,0.9303,S7,Villarrica/vn2,0.9134,0.0118,0.9303
+14,Contrafuerte,Puyehue-Cordón Caulle,0.8873,0.8823,0.8873,0.8802,S9,Puyehue_Cordon_Caulle/contrafuerte,0.9689,0.0375,0.8873
+15,Entrelagos (C. Caulle),Puyehue-Cordón Caulle,0.9863,0.9856,0.9863,0.9863,S9,Puyehue_Cordon_Caulle/entrelagosccaulle,,0.0,0.9863
+16,Entrelagos (Puyehue),Puyehue-Cordón Caulle,0.9866,0.9911,0.9866,0.9866,S9,Puyehue_Cordon_Caulle/entrelagospuyehue,,0.0,0.9866
+17,Futangue,Puyehue-Cordón Caulle,0.9726,0.9847,0.9744,0.9791,S8-vis,Puyehue_Cordon_Caulle/futangue,0.9973,0.0,0.9847
+18,T-Puyehue,Puyehue-Cordón Caulle,0.9809,0.9891,0.9809,0.9809,S9,Puyehue_Cordon_Caulle/tpuyehue,,0.0,0.9809
+19,Llanquihue,Calbuco,0.9827,0.9877,0.9827,0.9827,S9,Calbuco/llanquihue,,0.0,0.9827
+20,Ulmo,Calbuco,0.9805,0.9852,0.9805,0.9805,S9,Calbuco/ulmo,,0.0,0.9805

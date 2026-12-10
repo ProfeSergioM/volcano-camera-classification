@@ -1,0 +1,14 @@
+{
+  "title": "volcano-camera-classification: code for per-camera classification of volcano surveillance images with frozen foundation-model features",
+  "upload_type": "software",
+  "description": "Code that reproduces the experiments of the article on per-camera classification of OVDAS volcano surveillance images (frozen DINOv2 ViT-S/14 features and a per-view MLP head): backbone benchmark, class-grouping schemes, per-view evaluation, validation on unseen days, external validation on KLYU2017, per-camera versus shared heads, decision thresholds and the figures of the article. It runs on the dataset released with the article.",
+  "creators": [
+    {"name": "Morales Méndez, Sergio", "affiliation": "OVDAS, SERNAGEOMIN"},
+    {"name": "Riquelme Ríos, Soledad", "affiliation": "OVDAS, SERNAGEOMIN"},
+    {"name": "Hidalgo Bahamonde, Nicolás", "affiliation": "OVDAS, SERNAGEOMIN"},
+    {"name": "Mendoza Vivallo, Nicolás", "affiliation": "OVDAS, SERNAGEOMIN"}
+  ],
+  "license": "MIT",
+  "keywords": ["volcano monitoring", "surveillance cameras", "image classification", "foundation models", "DINOv2"],
+  "access_right": "open"
+}

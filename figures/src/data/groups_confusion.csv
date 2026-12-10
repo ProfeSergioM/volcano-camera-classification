@@ -1,0 +1,10 @@
+true,pred,n
+not_visible,not_visible,42635
+not_visible,visible_active,176
+not_visible,visible_quiet,159
+visible_active,not_visible,82
+visible_active,visible_active,29342
+visible_active,visible_quiet,992
+visible_quiet,not_visible,149
+visible_quiet,visible_active,1418
+visible_quiet,visible_quiet,31002

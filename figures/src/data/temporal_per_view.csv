@@ -1,0 +1,21 @@
+no,view,volcano,vista_key,f1_macro_dia,f1_macro_dia_vistas,f1_macro_futuro,f1_macro_futuro_vistas,f1_macro_hora,false_alarm_dia,false_alarm_dia_vistas,false_alarm_futuro,false_alarm_futuro_vistas,false_alarm_hora,act_recall_dia,act_recall_dia_vistas,act_recall_futuro,act_recall_futuro_vistas,act_recall_hora
+1,Andarivel,Nevados de Chillán,Nevados_Chillan/andarivel,0.4691,0.6297,0.7063,0.7063,0.831,0.1512,0.3291,0.0946,0.0946,0.0482,0.8917,0.8917,0.9939,0.9939,0.9267
+2,Arauco,Nevados de Chillán,Nevados_Chillan/arauco,0.6715,0.6715,0.3573,0.3573,0.9038,0.3192,0.3192,0.4233,0.4233,0.0499,0.9125,0.9125,,,0.9363
+3,Portezuelo,Nevados de Chillán,Nevados_Chillan/portezuelo,0.6902,0.6902,0.7464,0.7464,0.9253,0.2785,0.2785,0.1582,0.1582,0.1076,0.7107,0.7107,0.9024,0.9024,0.9633
+4,La Cruz,Llaima,Llaima/lacruz,0.7756,0.7756,0.9372,0.9372,0.9492,0.1514,0.1514,0.0243,0.0243,0.0073,0.8034,0.8034,0.9134,0.9134,0.8596
+5,Lave,Llaima,Llaima/lave,0.6171,0.6171,0.2887,0.4975,0.8618,0.1901,0.1901,0.3638,0.4942,0.0176,0.8824,0.8824,1.0,1.0,1.0
+6,Paile,Llaima,Llaima/paile,0.998,0.998,1.0,1.0,0.9996,0.0,0.0,0.0,0.0,0.0,,,,,
+7,Coñaripe,Villarrica,Villarrica/conaripe,0.4111,0.4111,0.6429,0.6429,0.9351,0.4256,0.4256,0.3188,0.3188,0.0314,0.7527,0.7527,0.9589,0.9589,0.9686
+8,CVV,Villarrica,Villarrica/cvv,0.2666,0.597,0.3649,0.9934,0.9753,0.5967,0.2739,0.5041,0.0,0.0067,0.981,0.98,0.9744,0.9744,0.9963
+9,Cuevas Volcánicas,Villarrica,Villarrica/pcuevasvolcanicas,0.3201,0.3887,0.2822,0.6495,0.901,0.1455,0.1438,0.5275,0.0742,0.0516,0.721,0.721,0.9952,0.9952,0.9813
+10,Llafenco,Villarrica,Villarrica/llafenco,0.4139,0.6005,0.094,0.417,0.8965,0.4374,0.4061,0.6376,0.7566,0.0456,0.9144,0.9144,1.0,1.0,0.9455
+11,Nevados,Villarrica,Villarrica/nevados,0.5158,0.6186,0.7722,0.7722,0.9751,0.2691,0.3479,0.1195,0.1195,0.0111,0.9495,0.9524,0.9798,0.9798,0.9903
+12,Pucón,Villarrica,Villarrica/pucon,0.3775,0.9355,0.2017,1.0,0.941,0.6569,0.0002,0.7249,0.0,0.001,0.993,0.993,1.0,1.0,0.997
+13,VN2,Villarrica,Villarrica/vn2,0.3847,0.457,0.3287,0.3287,0.9303,0.4102,0.4102,0.4953,0.4953,0.0118,0.9488,0.9557,0.75,0.75,0.9134
+14,Contrafuerte,Puyehue-Cordón Caulle,Puyehue_Cordon_Caulle/contrafuerte,0.5472,0.8938,0.8633,0.8633,0.8873,0.1838,0.0069,0.0175,0.0175,0.0375,0.7345,0.7345,0.6979,0.6979,0.9689
+15,Entrelagos (C. Caulle),Puyehue-Cordón Caulle,Puyehue_Cordon_Caulle/entrelagosccaulle,0.5849,0.9233,0.0387,,0.9863,0.0,0.0,0.0,,0.0,,,,,
+16,Entrelagos (Puyehue),Puyehue-Cordón Caulle,Puyehue_Cordon_Caulle/entrelagospuyehue,0.9107,0.9107,0.9314,0.9314,0.9866,0.0,0.0,0.0,0.0,0.0,,,,,
+17,Futangue,Puyehue-Cordón Caulle,Puyehue_Cordon_Caulle/futangue,0.5028,0.9854,,,0.9847,0.1325,0.004,,,0.0,0.9645,0.9905,,,0.9973
+18,T-Puyehue,Puyehue-Cordón Caulle,Puyehue_Cordon_Caulle/tpuyehue,0.6136,0.6136,0.3735,0.6195,0.9866,0.0,0.0,0.0,0.0,0.0,,,,,
+19,Llanquihue,Calbuco,Calbuco/llanquihue,0.9098,0.9098,0.5648,0.5815,0.9827,0.0,0.0,0.0,0.0,0.0,,,,,
+20,Ulmo,Calbuco,Calbuco/ulmo,0.9754,0.9754,0.4665,0.4665,0.9812,0.0,0.0,0.0,0.0,0.0,,,,,

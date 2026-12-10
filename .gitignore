@@ -1,0 +1,6 @@
+/data/
+/results/
+__pycache__/
+*.pyc
+figures/src/data/srtm/
+figures/*.png
