@@ -46,7 +46,7 @@ def folds_for(protocol, y, hours, days, ev):
                       cap_by_groups=True)
 
 
-def eval_view(view, X, y_raw, hours, days, synthetic, scheme, ev):
+def eval_view(view, X, y_raw, hours, days, synthetic, scheme, ev, head="mlp"):
     import torch
     torch.set_num_threads(1)
     y = apply_scheme(y_raw, scheme)
@@ -63,8 +63,8 @@ def eval_view(view, X, y_raw, hours, days, synthetic, scheme, ev):
         seen = np.zeros(len(ys), bool)
         for tr, te in folds:
             y_tr = np.concatenate([ys[tr], y[extra]])
-            P = HEADS["mlp"](np.concatenate([Xs[tr], X[extra]]), y_tr, Xs[te], classes, seed=ev["seed"],
-                             **ev.get("head_kwargs", {}).get("mlp", {}))
+            P = HEADS[head](np.concatenate([Xs[tr], X[extra]]), y_tr, Xs[te], classes, seed=ev["seed"],
+                             **ev.get("head_kwargs", {}).get(head, {}))
             pred[te] = np.array(classes)[P.argmax(1)]
             seen[te] = pd.Series(y_tr).value_counts().reindex(ys[te]).fillna(0).values >= MIN_SEEN
         tested = pred != None  # noqa: E711  (chrono only tests the most recent days)
@@ -84,7 +84,7 @@ def eval_view(view, X, y_raw, hours, days, synthetic, scheme, ev):
     return rows
 
 
-def main(backbone, scheme):
+def main(backbone, scheme, head="mlp"):
     cfg = load_config()
     ev = cfg["evaluation"]
     meta = load_metadata(cfg)
@@ -98,9 +98,9 @@ def main(backbone, scheme):
         pos = df.index.get_indexer(sub.index)
         jobs.append(delayed(eval_view)(view, np.asarray(X[sub.index.values]), sub["class"].values,
                                        sub["hour_group"].values, days[pos], sub["synthetic"].values,
-                                       schemes[view] if scheme == "deployed" else scheme, ev))
+                                       schemes[view] if scheme == "deployed" else scheme, ev, head))
     pv = pd.DataFrame([r for rs in Parallel(n_jobs=ev["n_jobs"])(jobs) for r in rs])
-    out = cfg["results_dir"] / "temporal" / f"{backbone}_{scheme}"
+    out = cfg["results_dir"] / "temporal" / (f"{backbone}_{scheme}" + ("" if head == "mlp" else f"_{head}"))
     out.mkdir(parents=True, exist_ok=True)
     pv.to_csv(out / "per_view.csv", index=False)
 
@@ -124,5 +124,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--backbone", default=DEPLOYED, choices=list(BACKBONES))
     ap.add_argument("--scheme", default="deployed", help="deployed (per view, views.csv) or S9, S8-vis, ...")
+    ap.add_argument("--head", default="mlp", choices=list(HEADS), help="mlp (default) or logreg (linear probe)")
     a = ap.parse_args()
-    main(a.backbone, a.scheme)
+    main(a.backbone, a.scheme, a.head)
