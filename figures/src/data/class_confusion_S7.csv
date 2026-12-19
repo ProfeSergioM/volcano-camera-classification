@@ -1,0 +1,8 @@
+class,cloudy,day_ash_emission,day_degassing,day_no_activity,night_activity,night_no_activity,no_visibility
+cloudy,21993,10,15,76,109,38,143
+day_ash_emission,11,5267,374,150,24,2,0
+day_degassing,7,334,11060,476,62,0,0
+day_no_activity,28,213,570,20765,27,24,0
+night_activity,29,124,44,5,12010,403,51
+night_no_activity,17,3,32,124,583,10094,89
+no_visibility,114,0,0,0,38,272,20162
